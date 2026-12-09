@@ -3,7 +3,6 @@ list-style-type: none ;
 margin: 0;
 padding: 0;
 overflow: hidden;
-background-color: #0f2847;
 display:flex;
 justify-content:center;
 }
@@ -72,4 +71,13 @@ padding: 14px 16px;
 
 .dropdown:hover .dropdown-content {
   display: block;
+}
+/* social media icons */
+ul.social li a svg {
+  width: 30px;
+  fill: #006727;
+}
+ul.social li a:hover svg {
+  fill: #22ff00;
+  transition: fill .5s;
 }
